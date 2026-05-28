@@ -1,0 +1,23 @@
+* {margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body
+{font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: auto;
+    padding: auto;
+    background-color: rgb(1, 57, 29);
+}
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #e8f5e9; /* Verde bem claro para contraste */
+}
+.imagem.projeto {
+    width: 100%;            /* Ocupa a largura total disponível... */
+    max-width: 500px;       /* ...mas não passa de 500 pixels de largura */
+    height: auto;           /* Ajusta a altura automaticamente para não distorcer */
+    display: block;         /* Transforma a imagem em um bloco para aceitar margens */
+    margin: 20px auto;      /* 20px de espaço em cima/baixo e 'auto' centraliza nas laterais */
+}
